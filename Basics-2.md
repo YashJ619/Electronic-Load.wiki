@@ -1,5 +1,5 @@
-## **Basic Implementation from Electronoobs** [Video](https://www.youtube.com/watch?v=88xuhR30-dY&ab_channel=Electronoobs).
-     Components :-
+## **Basic Implementation from Electronoobs (Analog version)** [Video](https://www.youtube.com/watch?v=88xuhR30-dY&ab_channel=Electronoobs).
+     Components Used:-
      1. MOSFET IRL3103.
 ```
 /* Arduino code for a precision scale with a 1Kg load cell, HX711 ADC and mode selector 
