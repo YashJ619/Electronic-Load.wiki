@@ -202,4 +202,3 @@ ISR(PCINT0_vect)
   }
 }
 ```
-## **Basic Implementation from Electronoobs (Analog version)**[https://www.youtube.com/watch?v=3XEf05flC4Q&t=846s&ab_channel=Electronoobs]
