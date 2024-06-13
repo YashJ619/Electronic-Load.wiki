@@ -7,6 +7,8 @@
 
 ![Basic CKT](https://github.com/YashJ619/Electronic-Load/assets/48347449/3799d0d5-37f2-44f9-bd9c-5a2e2723f657)![Battery Loging CKT](https://github.com/YashJ619/Electronic-Load/assets/48347449/f7f09214-7e58-4164-94b3-1ab575a8aa4d)
 
+
+***
 **Basic Implementation from Electronoobs (Analog version)** [Video](https://www.youtube.com/watch?v=88xuhR30-dY&ab_channel=Electronoobs).
 He has pretty much followed the same circuit in EEVblog. Directly Driving the MOSFET from op amp.
 ![sch_1](https://github.com/YashJ619/Electronic-Load/assets/48347449/9ab1b49e-9fa5-4a15-afee-2af54fb37f8c)
@@ -208,6 +210,8 @@ ISR(PCINT0_vect)
   }
 }
 ```
+
+***
 **Upgraded Version to digitally control the MOSFET by Electronoobs**. [Video](https://www.youtube.com/watch?v=3XEf05flC4Q&ab_channel=Electronoobs)
 Here he uses 12-bit DAC to precisely control the op amp  non inverting input voltage.
 Components:
@@ -1325,3 +1329,6 @@ if (clk_State != Last_State){
  }  
 }
 ```
+
+***
+hi
