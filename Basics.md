@@ -14,6 +14,8 @@ He has pretty much followed the same circuit in EEVblog. Directly Driving the MO
      Components Used:-
      1. MOSFET IRL3103.
      2. LM324 op-amp.
+     3. ADS1115 ADC 16-bit.
+
 ```
 /* Arduino code for a precision scale with a 1Kg load cell, HX711 ADC and mode selector 
  * Schematic: https://electronoobs.com/eng_arduino_tut115_sch1.php
