@@ -33,9 +33,15 @@ Components Used:-
 
 ***
 
-**Explain need of external components in feedback loop with op amp to drive MOSFET.** [Video](https://www.youtube.com/watch?v=vd5IBFFjnOc&t=1983s&ab_channel=theBreadboard)
+**Video from theBreadboard. Explain need of external components in feedback loop with op amp to drive MOSFET.** [Video](https://www.youtube.com/watch?v=vd5IBFFjnOc&t=1983s&ab_channel=theBreadboard)
 
 Very nice explanation of problems in driving MOSFET.
 Components Used:-
 1. TLC2142 op amp.
 2. IFRP640.
+
+***
+
+**Video from theBreadboard. Improvements made by him in old design.**  [Video](https://www.youtube.com/watch?v=rh32ylmlz-A&ab_channel=theBreadboard)
+
+Change gate drive resistor, added capacitor in parallel to gate drive resistor, change value of feedback resistor.
