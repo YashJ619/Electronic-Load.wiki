@@ -1329,6 +1329,4 @@ if (clk_State != Last_State){
  }  
 }
 ```
-
-***
-hi
+**Explain need of external components in feedback loop with op amp to drive MOSFET.**[Video](https://www.youtube.com/watch?v=vd5IBFFjnOc&t=1983s&ab_channel=theBreadboard)
