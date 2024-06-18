@@ -10,7 +10,7 @@
 ***
 
 **Basic Implementation from Electronoobs (Analog version)** [Video](https://www.youtube.com/watch?v=88xuhR30-dY&ab_channel=Electronoobs).
-He has pretty much followed the same circuit in EEVblog. Directly Driving the MOSFET from op amp.For [Source Code](../blob/main/extra/src/analog_ctrl_el.ino)
+He has pretty much followed the same circuit in EEVblog. Directly Driving the MOSFET from op amp. For [Source Code](../blob/main/extra/src/analog_ctrl_el.ino).
 
 ![sch_1](https://github.com/YashJ619/Electronic-Load/assets/48347449/9ab1b49e-9fa5-4a15-afee-2af54fb37f8c)
 
@@ -22,10 +22,11 @@ He has pretty much followed the same circuit in EEVblog. Directly Driving the MO
 ***
 
 **Upgraded Version to digitally control the MOSFET by Electronoobs**. [Video](https://www.youtube.com/watch?v=3XEf05flC4Q&ab_channel=Electronoobs)
-Here he uses 12-bit DAC to precisely control the op amp  non inverting input voltage. For [Source Code](../blob/main/extra/src/digital_ctrl_el.ino)
-Components:
-1. IRF3205.
-2. MCP4725 12-bit DAC.
+Here he uses 12-bit DAC to precisely control the op amp  non inverting input voltage. For [Source Code](../blob/main/extra/src/digital_ctrl_el.ino).
+
+    Components Used:-
+    1. IRF3205.
+    2. MCP4725 12-bit DAC.
 
 ![sch_1 (1)](https://github.com/YashJ619/Electronic-Load/assets/48347449/52271b07-f3cc-40df-a4fb-b3f9036ecb09)
 
