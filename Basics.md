@@ -13,12 +13,12 @@ Components Used:-
 **Basic Implementation from Electronoobs (Analog version)** [Video](https://www.youtube.com/watch?v=88xuhR30-dY&ab_channel=Electronoobs).
 He has pretty much followed the same circuit in EEVblog. Directly Driving the MOSFET from op amp. For [Source Code](../blob/main/extra/src/analog_ctrl_el.ino).
 
-![sch_1](https://github.com/YashJ619/Electronic-Load/assets/48347449/9ab1b49e-9fa5-4a15-afee-2af54fb37f8c)
-
 Components Used:-
 1. MOSFET IRL3103.
 2. LM324 op-amp.
 3. ADS1115 ADC 16-bit.
+
+![sch_1](https://github.com/YashJ619/Electronic-Load/assets/48347449/9ab1b49e-9fa5-4a15-afee-2af54fb37f8c)
 
 ***
 
