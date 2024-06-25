@@ -20,3 +20,20 @@ For [Source Code](../blob/main/extra/src/Part1.ino).
 ***
 
 ## Part 2:-
+
+Modifications:-
+1. Software upgrades.
+2. Added Lipo Battery Discharge feature.
+3. Added RTC Chip.
+4. Changed Power MOSFET. (To BUK956R1-100E)
+
+Explain about:-
+1. Safe Operating area in datasheet.
+2. Total Power Dissipation wrt temperature.
+3. Temperature rise calculation.
+
+Components Used:-
+1. BUK956R1-100E Logic Level MOSFET.
+2. MCP79410 RTC IC.
+
+For [Source Code](../blob/main/extra/src/Part2.ino).
