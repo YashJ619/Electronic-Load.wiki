@@ -60,4 +60,5 @@ Components Used:-
 3. REF5040 Voltage Ref IC. (Capacitors with low esr are better so tantalum capacitors are used)
 
 For [Source Code](../blob/main/extra/src/Part3.ino).
+
 For [Schematics](../blob/main/extra/DC_Load_Schematic_ver3.pdf).
