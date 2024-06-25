@@ -61,3 +61,23 @@ Components Used:-
 
 For [Source Code](../blob/main/extra/src/Part3.ino).
 For [Schematics](../blob/main/extra/DC_Load_Schematic_ver3.pdf).
+
+***
+
+## Part 4:-
+
+Modifications:-
+1. Load Voltage Sense circuit.
+2. Adding parallel MOSFET.
+
+Explain about:-
+1. Requirement of voltage ref ic and how to improves accuracy.
+2. How adding a resistor in input can protect op amp if mosfet is shorted.
+
+Components Used:-
+1. UF5408 Diode across current sense resistor.
+2. MCP79410 RTC IC.
+3. REF5040 Voltage Ref IC. (Capacitors with low esr are better so tantalum capacitors are used)
+
+For [Source Code](../blob/main/extra/src/Part3.ino).
+For [Schematics](../blob/main/extra/DC_Load_Schematic_ver3.pdf).
