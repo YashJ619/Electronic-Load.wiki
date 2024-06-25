@@ -37,3 +37,7 @@ Components Used:-
 2. MCP79410 RTC IC.
 
 For [Source Code](../blob/main/extra/src/Part2.ino).
+
+***
+
+## Part 3:-
