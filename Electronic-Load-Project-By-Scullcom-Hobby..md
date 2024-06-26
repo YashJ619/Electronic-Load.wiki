@@ -103,3 +103,24 @@ Explain about:-
 For [Source Code](../blob/main/extra/src/Part5.ino).
 
 For [Schematics](../blob/main/extra/DC_Load_Schematic_ver5.pdf).
+
+***
+
+## Part 6:-
+
+Modifications:-
+1. Improvements to parallel MOSFET drive circuit.
+2. Added External Pulse drive circuit.
+
+Explain about:-
+1. How there is still mismatch of current in Parallel MOSFETs. How that could be improved.
+
+Components Used:-
+1. 4N25 Opto coupler.
+2. 74LVC2G14.
+
+For [Source Code](../blob/main/extra/src/Part6.ino).
+
+![Part6SCH](https://github.com/YashJ619/Electronic-Load/assets/48347449/e87b9ff1-7f45-4aac-8d40-0d8b2eac2c50)
+
+![Part6SCH2](https://github.com/YashJ619/Electronic-Load/assets/48347449/63892079-46d6-4fcb-a440-bf6f3bb62513)
