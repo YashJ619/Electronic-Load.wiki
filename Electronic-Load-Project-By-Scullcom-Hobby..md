@@ -60,6 +60,7 @@ Components Used:-
 3. REF5040 Voltage Ref IC. (Capacitors with low esr are better so tantalum capacitors are used)
 
 For [Source Code](../blob/main/extra/src/Part3.ino).
+
 For [Schematics](../blob/main/extra/DC_Load_Schematic_ver3.pdf).
 
 ***
@@ -69,18 +70,17 @@ For [Schematics](../blob/main/extra/DC_Load_Schematic_ver3.pdf).
 Modifications:-
 1. Load Voltage Sense circuit.
 2. Adding parallel MOSFET.
+3. Software upgrade.
 
 Explain about:-
-1. Requirement of voltage ref ic and how to improves accuracy.
-2. How adding a resistor in input can protect op amp if mosfet is shorted.
+1. Use of differential op amp for voltage sensing for better accuracy.
 
 Components Used:-
-1. UF5408 Diode across current sense resistor.
-2. MCP79410 RTC IC.
+1. OPA277 differential op amp. (Through adding inverting supply and differential op amp we can go down to 0v if needed)
+2. ICL7660 Inverting voltage converter.
 3. REF5040 Voltage Ref IC. (Capacitors with low esr are better so tantalum capacitors are used)
 
 For [Source Code](../blob/main/extra/src/Part4.ino).
-For [Schematics](../blob/main/extra/DC_Load_Schematic_ver4.pdf).
 
 ***
 
@@ -101,4 +101,5 @@ Explain about:-
 5. Transient modes like continuous, toggle, pulse.
 
 For [Source Code](../blob/main/extra/src/Part5.ino).
+
 For [Schematics](../blob/main/extra/DC_Load_Schematic_ver5.pdf).
