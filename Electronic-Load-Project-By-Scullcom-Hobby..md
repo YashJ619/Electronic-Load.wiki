@@ -79,5 +79,26 @@ Components Used:-
 2. MCP79410 RTC IC.
 3. REF5040 Voltage Ref IC. (Capacitors with low esr are better so tantalum capacitors are used)
 
-For [Source Code](../blob/main/extra/src/Part3.ino).
-For [Schematics](../blob/main/extra/DC_Load_Schematic_ver3.pdf).
+For [Source Code](../blob/main/extra/src/Part4.ino).
+For [Schematics](../blob/main/extra/DC_Load_Schematic_ver4.pdf).
+
+***
+
+## Part 5:-
+
+Modifications:-
+1. Improvements to parallel MOSFET.
+2. User defined battery cut off voltage.
+3. User defined safety limits.
+4. Transient mode option.
+5. Software bug fix and upgrade.
+
+Explain about:-
+1. Alternative MOSFET. (STP80NF55, PSMN2R5-60PL, IRL3705NPbF)
+2. How there is mismatch of current in Parallel MOSFETs. How that could be improved.
+3. Explains how gate voltage is related to temperature of MOSFET. How to compensate it with temperature. 
+4. On resistance factor vs junction temperature. (mostly it is positive temperature coefficient PTC)
+5. Transient modes like continuous, toggle, pulse.
+
+For [Source Code](../blob/main/extra/src/Part5.ino).
+For [Schematics](../blob/main/extra/DC_Load_Schematic_ver5.pdf).
