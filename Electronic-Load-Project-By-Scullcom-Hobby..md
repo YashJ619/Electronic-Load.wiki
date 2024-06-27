@@ -124,3 +124,35 @@ For [Source Code](../blob/main/extra/src/Part6.ino).
 ![Part6SCH](https://github.com/YashJ619/Electronic-Load/assets/48347449/e87b9ff1-7f45-4aac-8d40-0d8b2eac2c50)
 
 ![Part6SCH2](https://github.com/YashJ619/Electronic-Load/assets/48347449/63892079-46d6-4fcb-a440-bf6f3bb62513)
+
+***
+
+## Part 7:-
+
+Modifications:-
+1. Input Reverse Voltage Protection with Diode.
+2. Output offset voltage error correction in op-amp.
+3. Fixed inrush current flow on startup. 
+3. Replaced inverting voltage IC with LTC1040.
+4. Improvement to gate drive circuit.
+5. PWM control FAN.
+
+Explain about:-
+1. How offset voltage could be corrected.
+2. How inverting voltage regulator could be made more precise.  
+
+Components Used:-
+1. MBR41H100CT.
+2. LTC1046.
+
+For [Source Code](../blob/main/extra/src/Part7.ino).
+
+![Part7pic1](https://github.com/YashJ619/Electronic-Load/assets/48347449/e5f765f2-bf50-401e-9b20-e645ade70f88)
+
+![Part7pic2](https://github.com/YashJ619/Electronic-Load/assets/48347449/349cd3a7-6cdc-411c-b948-a34125a4a376)
+
+![Part7pic3](https://github.com/YashJ619/Electronic-Load/assets/48347449/d3159000-3880-4605-82cb-1050df0f595b)
+
+![Part7SCH](https://github.com/YashJ619/Electronic-Load/assets/48347449/d38bdb25-7a65-462a-af38-4fa1041b0253)
+
+***
